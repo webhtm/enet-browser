@@ -2,7 +2,7 @@
 
 ## The frontend is yours
 
-ENET is an **electron** based browser, it has tools that open in the sidebar, which allows you to manipulate the websites you visit in many ways.
+ENET is an **electron** based browser, it has tools that open in the sidebar, which allow you to manipulate the websites you visit in many ways.
 
 Another defining feature of ENET is that you can simulate every web permission so the website detects it as granted, and also for some, set their assets e.g. Camera, Microphone, Screen sharing. There are also advanced privacy and security features such as Isolated Tabs, Box Manager and Cookie Manager. You can also set multiple users for ENET and can lock each. You can also use virtual passkeys whch is useful in Linux because Linux doesn't have a native passkey store, and virtual passkeys work just like real ones. And you can use both **extension stores** which are Chrome Web Store and Firefox Add-ons. Extensions from both stores work.
 
