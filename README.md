@@ -22,3 +22,5 @@ More defining features:
 **Most basic features exist, some may be missing and we'll add them.**
 
 Support is only currently for Linux. Windows and Android versions coming soon!
+
+Warnings to know are in the releases / readme.txt
